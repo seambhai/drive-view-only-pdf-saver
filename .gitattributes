@@ -1,0 +1,6 @@
+# Keep LF line endings in the repo (avoids "LF will be replaced by CRLF" noise on Windows)
+* text=auto
+*.js text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
+*.png binary

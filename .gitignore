@@ -1,0 +1,12 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Tooling (if you add any later)
+node_modules/
+
+# Never commit the documents you test with
+*.pdf
